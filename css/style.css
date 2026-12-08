@@ -1211,7 +1211,10 @@ footer{
    SCROLL ANIMATION
 ========================================== */
 
-.fade-up{
+/* Hidden only when JavaScript is running (index.html adds .js), so the page
+   stays readable if scripts are off or fail to load. */
+
+.js .fade-up{
 
     opacity:0;
 
@@ -1221,7 +1224,7 @@ footer{
 
 }
 
-.fade-up.active{
+.js .fade-up.active{
 
     opacity:1;
 
@@ -1379,7 +1382,7 @@ font-weight:700;
    REVEAL ANIMATION
 ========================================== */
 
-section{
+.js section{
 
 opacity:0;
 
@@ -1389,7 +1392,7 @@ transition:all .8s ease;
 
 }
 
-section.active{
+.js section.active{
 
 opacity:1;
 
@@ -1400,7 +1403,7 @@ transform:translateY(0);
    LOADED EFFECT
 ========================================== */
 
-body{
+.js body{
 
 opacity:0;
 
@@ -1408,7 +1411,7 @@ transition:opacity .5s ease;
 
 }
 
-body.loaded{
+.js body.loaded{
 
 opacity:1;
 
@@ -1427,6 +1430,44 @@ cursor:pointer;
 width:100%;
 
 font-size:17px;
+
+}
+
+/* ==========================================
+   DEMO FORM MESSAGES
+========================================== */
+
+.form-note{
+
+margin-bottom:20px;
+
+padding:12px 16px;
+
+background:var(--light);
+
+border:1px solid var(--border);
+
+border-radius:12px;
+
+color:var(--gray);
+
+font-size:15px;
+
+}
+
+.form-status{
+
+margin-top:16px;
+
+color:var(--dark);
+
+font-weight:500;
+
+}
+
+.form-status:empty{
+
+display:none;
 
 }
 

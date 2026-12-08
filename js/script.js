@@ -200,27 +200,34 @@ counters.forEach(counter => counterObserver.observe(counter));
    CONTACT FORM
 ========================================== */
 
+// There is no backend, so the form is a demo. It says so plainly and keeps
+// what the visitor typed, rather than pretending the message was sent.
+
 const contactForm = document.querySelector(".contact-form");
 
 if (contactForm) {
+
+    const formStatus = contactForm.querySelector(".form-status");
 
     contactForm.addEventListener("submit", function (e) {
 
         e.preventDefault();
 
-        alert("Thank you! Your message has been sent successfully.");
-
-        contactForm.reset();
+        formStatus.textContent =
+            "Thanks for trying the form! This is a demo, so your message has not been sent.";
 
     });
 
 }
 
 /* ==========================================
-   PRELOADER (Optional)
+   FADE IN THE PAGE
 ========================================== */
 
-window.addEventListener("load", () => {
+// This script runs at the end of <body>, so the content is ready now.
+// Waiting for the "load" event would also wait for every image and font.
+
+requestAnimationFrame(() => {
 
     document.body.classList.add("loaded");
 
