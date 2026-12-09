@@ -1,8 +1,12 @@
-# DecodeLabs - Professional Software Company Landing Page
+# DecodeLabs Landing Page (Demo Project)
 
 ## 📌 Overview
 
-DecodeLabs is a modern, responsive software company landing page developed using HTML, CSS, and JavaScript. The website is designed with a clean UI, smooth animations, responsive layout, and an interactive user experience.
+A responsive software company landing page built with HTML, CSS, and JavaScript during my DecodeLabs web development internship. The website is designed with a clean UI, smooth animations, responsive layout, and an interactive user experience.
+
+> **Note:** This is a demo project for learning and portfolio purposes. It is not the official DecodeLabs website. The statistics and testimonials are sample content, and the contact form has no backend, so messages are not sent anywhere.
+
+- **Live demo:** https://hadia1792004.github.io/DecodeLabs-Project-2/
 
 ---
 
@@ -11,12 +15,13 @@ DecodeLabs is a modern, responsive software company landing page developed using
 - Responsive Design
 - Modern User Interface
 - Sticky Navigation Bar
+- Mobile Hamburger Menu
 - Smooth Scrolling Navigation
-- Animated Statistics Counter
+- Animated Statistics Counter (sample figures)
 - Portfolio Section
 - Services Section
-- Testimonials
-- Contact Form
+- Sample Testimonials
+- Demo Contact Form (no backend)
 - Back to Top Button
 - Scroll Reveal Animations
 
