@@ -213,15 +213,79 @@ font-size:24px;
 
 }
 
-.nav-menu{
+.nav-btn{
 
 display:none;
 
 }
 
-.nav-btn{
+/* With JavaScript, the links collapse behind the menu button. */
+
+.js .menu-toggle{
+
+display:flex;
+
+}
+
+.js .nav-menu{
 
 display:none;
+
+}
+
+.js .nav-menu.open{
+
+display:flex;
+
+flex-direction:column;
+
+gap:0;
+
+position:absolute;
+
+top:100%;
+
+left:0;
+
+right:0;
+
+padding:8px 0;
+
+background:#fff;
+
+box-shadow:0 12px 24px rgba(0,0,0,.08);
+
+}
+
+.js .nav-menu.open a{
+
+display:block;
+
+padding:14px 6%;
+
+}
+
+/* Without JavaScript, the links stay visible and wrap below the logo. */
+
+html:not(.js) .navbar{
+
+height:auto;
+
+flex-wrap:wrap;
+
+padding:12px 0;
+
+row-gap:8px;
+
+}
+
+html:not(.js) .nav-menu{
+
+width:100%;
+
+flex-wrap:wrap;
+
+gap:8px 18px;
 
 }
 

@@ -67,6 +67,70 @@ navLinks.forEach(link=>{
 
 });
 /* ==========================================
+   MOBILE MENU
+========================================== */
+
+// On phones the links collapse behind a menu button (see responsive.css).
+
+const menuToggle = document.querySelector(".menu-toggle");
+
+const navMenu = document.querySelector(".nav-menu");
+
+function setMenuOpen(isOpen){
+
+    navMenu.classList.toggle("open", isOpen);
+
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+    menuToggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+
+}
+
+if (menuToggle && navMenu) {
+
+    menuToggle.addEventListener("click", () => {
+
+        setMenuOpen(!navMenu.classList.contains("open"));
+
+    });
+
+    // Close after choosing a section, on Escape, or on a tap outside the header.
+
+    navMenu.querySelectorAll("a").forEach(link => {
+
+        link.addEventListener("click", () => setMenuOpen(false));
+
+    });
+
+    document.addEventListener("keydown", (e) => {
+
+        if (e.key === "Escape" && navMenu.classList.contains("open")) {
+
+            setMenuOpen(false);
+
+            menuToggle.focus();
+
+        }
+
+    });
+
+    document.addEventListener("click", (e) => {
+
+        if (!e.target.closest("header")) setMenuOpen(false);
+
+    });
+
+    // Reset if the screen grows past the phone layout while the menu is open.
+
+    window.matchMedia("(min-width:577px)").addEventListener("change", (e) => {
+
+        if (e.matches) setMenuOpen(false);
+
+    });
+
+}
+
+/* ==========================================
    BACK TO TOP BUTTON
 ========================================== */
 
@@ -76,7 +140,9 @@ backToTop.href = "#";
 
 backToTop.className = "back-to-top";
 
-backToTop.innerHTML = '<i class="fa-solid fa-arrow-up"></i>';
+backToTop.setAttribute("aria-label", "Back to top");
+
+backToTop.innerHTML = '<i class="fa-solid fa-arrow-up" aria-hidden="true"></i>';
 
 document.body.appendChild(backToTop);
 
@@ -137,7 +203,7 @@ const footer = document.querySelector(".footer-bottom p");
 
 if(footer){
 
-footer.innerHTML=`© ${year} DecodeLabs. All Rights Reserved.`;
+footer.textContent=`© ${year} Hadia Hassan. Demo project, not the official DecodeLabs website.`;
 
 }
 /* ==========================================

@@ -6,10 +6,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>DecodeLabs | Modern Software Company</title>
+    <title>DecodeLabs Landing Page | Demo Project</title>
 
     <meta name="description"
-        content="Professional Software Company Landing Page built using HTML, CSS and JavaScript">
+        content="A demo software company landing page built with HTML, CSS and JavaScript during a DecodeLabs web development internship. Not the official DecodeLabs website.">
 
     <!-- Lets the CSS hide animated content only when JavaScript can show it again -->
     <script>document.documentElement.classList.add("js");</script>
@@ -46,13 +46,13 @@
 
             <nav class="navbar">
 
-                <a href="#" class="logo">
+                <a href="#home" class="logo">
 
                     Decode<span>Labs</span>
 
                 </a>
 
-                <ul class="nav-menu">
+                <ul class="nav-menu" id="nav-menu">
 
                     <li><a href="#home">Home</a></li>
 
@@ -72,6 +72,20 @@
 
                 </a>
 
+                <!-- Shown on phones (576px and below) when JavaScript is running -->
+                <button
+                    type="button"
+                    class="menu-toggle"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="nav-menu">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
             </nav>
 
         </div>
@@ -88,7 +102,7 @@
 
                 <span class="hero-tag">
 
-                    🚀 Welcome to DecodeLabs
+                    🚀 Demo Project
 
                 </span>
 
@@ -108,6 +122,14 @@
 
                 </p>
 
+                <p class="demo-note">
+
+                    A practice landing page built during a DecodeLabs web
+                    development internship. It is not the official DecodeLabs
+                    website, and the figures and testimonials are samples.
+
+                </p>
+
                 <div class="hero-buttons">
 
                     <a href="#services" class="btn-primary">
@@ -121,34 +143,6 @@
                         View Portfolio
 
                     </a>
-
-                </div>
-
-                <div class="hero-info">
-
-                    <div>
-
-                        <h3>850+</h3>
-
-                        <span>Projects</span>
-
-                    </div>
-
-                    <div>
-
-                        <h3>320+</h3>
-
-                        <span>Clients</span>
-
-                    </div>
-
-                    <div>
-
-                        <h3>45+</h3>
-
-                        <span>Experts</span>
-
-                    </div>
 
                 </div>
 
@@ -170,28 +164,28 @@
 
     <div class="container">
 
-        <h2 class="section-title">Trusted By Leading Companies</h2>
+        <h2 class="section-title">Built With</h2>
 
         <div class="trusted-logos">
 
             <div class="logo-box">
-                <i class="fa-brands fa-google"></i>
-                <span>Google</span>
+                <i class="fa-brands fa-html5" aria-hidden="true"></i>
+                <span>HTML5</span>
             </div>
 
             <div class="logo-box">
-                <i class="fa-brands fa-microsoft"></i>
-                <span>Microsoft</span>
+                <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+                <span>CSS3</span>
             </div>
 
             <div class="logo-box">
-                <i class="fa-brands fa-amazon"></i>
-                <span>Amazon</span>
+                <i class="fa-brands fa-js" aria-hidden="true"></i>
+                <span>JavaScript</span>
             </div>
 
             <div class="logo-box">
-                <i class="fa-brands fa-github"></i>
-                <span>GitHub</span>
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub Pages</span>
             </div>
 
         </div>
@@ -397,7 +391,7 @@
         <h2 class="section-title">Our Portfolio</h2>
 
         <p class="section-subtitle">
-            Some of our recent projects and digital solutions.
+            Sample project cards showing how a portfolio could be presented.
         </p>
 
         <div class="portfolio-grid">
@@ -454,6 +448,15 @@
 
 <section class="statistics">
 
+    <div class="container">
+
+        <p class="stats-note">
+            Sample figures that demonstrate the animated counters.
+            They are not real company data.
+        </p>
+
+    </div>
+
     <div class="container stats-grid">
 
         <div class="stat-box">
@@ -500,13 +503,14 @@
 
         <h2 class="section-title">
 
-            Client Testimonials
+            Sample Testimonials
 
         </h2>
 
         <p class="section-subtitle">
 
-            Here's what our clients say about us.
+            Placeholder reviews that show the testimonial layout.
+            They are not from real clients.
 
         </p>
 
@@ -518,14 +522,14 @@
 
                 <p>
 
-                    DecodeLabs delivered an outstanding website
-                    with excellent performance.
+                    The website loads quickly and looks
+                    great on every device.
 
                 </p>
 
-                <h4>Sarah Johnson</h4>
+                <h4>Sample Client A</h4>
 
-                <span>CEO, TechNova</span>
+                <span>Placeholder review</span>
 
             </div>
 
@@ -535,14 +539,14 @@
 
                 <p>
 
-                    Professional team, clean code and
-                    amazing communication.
+                    Clean design, clear sections and
+                    easy navigation.
 
                 </p>
 
-                <h4>David Wilson</h4>
+                <h4>Sample Client B</h4>
 
-                <span>Startup Founder</span>
+                <span>Placeholder review</span>
 
             </div>
 
@@ -552,14 +556,14 @@
 
                 <p>
 
-                    Highly recommended for modern
-                    web development services.
+                    A good example of a modern,
+                    responsive business website.
 
                 </p>
 
-                <h4>Emily Brown</h4>
+                <h4>Sample Client C</h4>
 
-                <span>Business Owner</span>
+                <span>Placeholder review</span>
 
             </div>
 
@@ -622,58 +626,61 @@
                 <h3>Get In Touch</h3>
 
                 <p>
-                    We'd love to hear from you. Contact us for
-                    websites, web applications and software solutions.
+                    This section shows how a contact area could look.
+                    Because this is a demo project, no real address,
+                    email or phone number is listed.
                 </p>
 
                 <div class="contact-item">
 
-                    <i class="fa-solid fa-location-dot"></i>
+                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
 
-                    <span>Islamabad, Pakistan</span>
-
-                </div>
-
-                <div class="contact-item">
-
-                    <i class="fa-solid fa-envelope"></i>
-
-                    <span>info@decodelabs.com</span>
-
-                </div>
-
-                <div class="contact-item">
-
-                    <i class="fa-solid fa-phone"></i>
-
-                    <span>+92 300 1234567</span>
+                    <span>Contact details omitted for this demo</span>
 
                 </div>
 
             </div>
 
-            <form class="contact-form">
+            <form class="contact-form" aria-describedby="form-note">
 
-                <p class="form-note">
+                <p class="form-note" id="form-note">
                     This is a demo form for a portfolio project.
                     Messages are not sent anywhere.
                 </p>
 
+                <label for="contact-name">Full Name</label>
+
                 <input
                     type="text"
-                    placeholder="Full Name"
+                    id="contact-name"
+                    name="name"
+                    autocomplete="name"
                     required>
+
+                <label for="contact-email">Email Address</label>
 
                 <input
                     type="email"
-                    placeholder="Email Address"
+                    id="contact-email"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
                     required>
+
+                <label for="contact-subject">
+                    Subject <span class="optional">(optional)</span>
+                </label>
 
                 <input
                     type="text"
-                    placeholder="Subject">
+                    id="contact-subject"
+                    name="subject">
+
+                <label for="contact-message">Message</label>
 
                 <textarea
+                    id="contact-message"
+                    name="message"
                     rows="6"
                     placeholder="Write your message here..."></textarea>
 
@@ -711,9 +718,9 @@
 
             <p>
 
-                We build modern websites,
-                web applications and digital
-                experiences for startups and businesses.
+                A demo landing page for a software
+                company, built with HTML, CSS and
+                JavaScript.
 
             </p>
 
@@ -725,7 +732,7 @@
 
             <ul>
 
-                <li><a href="#">Home</a></li>
+                <li><a href="#home">Home</a></li>
 
                 <li><a href="#services">Services</a></li>
 
@@ -761,17 +768,19 @@
 
         <div class="footer-social">
 
-            <h4>Follow Us</h4>
+            <h4>Project Source</h4>
 
             <div class="social-icons">
 
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a
+                    href="https://github.com/Hadia1792004/DecodeLabs-Project-2"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View this project's source code on GitHub (opens in a new tab)">
 
-                <a href="#"><i class="fab fa-instagram"></i></a>
+                    <i class="fab fa-github" aria-hidden="true"></i>
 
-                <a href="#"><i class="fab fa-linkedin-in"></i></a>
-
-                <a href="#"><i class="fab fa-github"></i></a>
+                </a>
 
             </div>
 
@@ -783,7 +792,7 @@
 
         <p>
 
-            © 2026 DecodeLabs. All Rights Reserved.
+            © 2026 Hadia Hassan. Demo project, not the official DecodeLabs website.
 
         </p>
 
